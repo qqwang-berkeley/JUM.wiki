@@ -1,6 +1,6 @@
 Welcome to the JUM wiki!
 
-Here is a complete guide to JUM including manual, installation, and explanation of the output files, for JUM version __2.0__ and up.
+Here is a complete guide to JUM including manual, installation, and explanation of the output files, for __JUM version 2.0 and up__.
 
 
 Installation: <https://github.com/qqwang-berkeley/JUM/wiki/0.a-Installation>
