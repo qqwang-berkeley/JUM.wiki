@@ -11,4 +11,4 @@ Here is a complete guide to JUM including manual, installation, and explanation 
 
 * Output files: <https://github.com/qqwang-berkeley/JUM/wiki/2.2-Output-files-(v2.0-and-up)>
 
-* Workaround if you do not have biological replicates: <https://github.com/qqwang-berkeley/JUM/wiki/4.-Workaround-if-you-do-not-have-biological-replicates>
+* Workaround if you do not have biological replicates: <https://github.com/qqwang-berkeley/JUM/wiki/4.2.-Workaround-if-you-do-not-have-biological-replicates-(version-2.0.2-)>
